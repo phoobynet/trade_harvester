@@ -4,7 +4,7 @@ go 1.20
 
 require (
 	github.com/alpacahq/alpaca-trade-api-go/v3 v3.0.1
-	github.com/sirupsen/logrus v1.9.2
+	github.com/sirupsen/logrus v1.9.3
 	gorm.io/driver/sqlite v1.5.1
 	gorm.io/gorm v1.25.1
 )
